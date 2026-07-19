@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "VocalLift",
+    "slug": "vocalift",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0D1117",
+    "splash": {
+      "backgroundColor": "#0D1117"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "VocalLift uses the microphone to let you log workouts by voice.",
+        "NSSpeechRecognitionUsageDescription": "VocalLift transcribes your speech to build structured workout logs."
+      }
+    },
+    "android": {
+      "permissions": ["RECORD_AUDIO"],
+      "package": "com.vocalift.app"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
